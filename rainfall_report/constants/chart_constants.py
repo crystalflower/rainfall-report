@@ -1,0 +1,24 @@
+from rainfall_report.models.region_rainfall import Region
+
+ROLLING_WINDOW_YEARS = 10
+
+REGION_COLORS = {
+    Region.SCOTLAND_WEST: "#1e8ed4",
+    Region.SCOTLAND_EAST: "#de792a",
+}
+
+SURFACE_COLOR = "#ffffff"
+TEXT_PRIMARY_COLOR = "#000000"
+TEXT_SECONDARY_COLOR = "#525252"
+GRID_COLOR = "#e3e3e3"
+FONT_FAMILY = "Arial, sans-serif"
+
+CHART_TEMPLATE = "plotly_white"
+CHART_HEIGHT = 520
+CHART_MARGIN = {"t": 70, "l": 70, "r": 30, "b": 50}
+
+ANNUAL_LINE_WIDTH = 1
+ANNUAL_LINE_OPACITY = 0.35
+AVERAGE_LINE_WIDTH = 2
+HIGHLIGHT_MARKER_SIZE = 10
+MARKER_RING_WIDTH = 2

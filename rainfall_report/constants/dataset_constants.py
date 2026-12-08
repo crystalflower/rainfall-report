@@ -1,0 +1,7 @@
+YEAR_COLUMN = "year"
+ANNUAL_COLUMN = "ann"
+
+SOURCE_PREFIX = "Source:"
+LAST_UPDATED_PREFIX = "Last updated"
+MISSING_VALUE_MARKERS = ("---", "")
+COLUMN_METADATA_KEY = "column"
